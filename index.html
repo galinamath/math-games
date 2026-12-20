@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101225"><title>Математика на автомате</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="logo">×</div><div><strong>НА АВТОМАТЕ</strong><small>Таблица умножения</small></div></div><div class="header-right"><span class="tag">Тренировка к ОГЭ</span><button class="quiet" id="reset-progress" title="Сбросить сохранённые результаты">Сбросить прогресс</button></div></header>
+<main>
+<section id="home"><div class="hero"><div class="hero-copy"><span class="eyebrow">ТВОЙ ЛИЧНЫЙ ТРЕНАЖЁР</span><h1>Умножай.<br><em>Играй. Запоминай.</em></h1><p>Три игры, короткие тренировки и повторение сложных примеров. В своём темпе, без оценок и сравнения с другими.</p></div><div class="hero-art" aria-hidden="true"><div class="float f1">7 × 8</div><div class="float f2">56</div><div class="float f3">9 × 6</div><div class="float f4">54</div><div class="orbit"></div></div></div>
+<div class="stats"><div><span>Тренировок</span><strong id="stat-games">0</strong></div><div><span>Верных ответов</span><strong id="stat-correct">0</strong></div><div><span>Точность</span><strong id="stat-accuracy">—</strong></div><div><span>Лучшая серия</span><strong id="stat-streak">0</strong></div></div>
+<section class="section"><div class="section-heading"><h2>Выбери уровень</h2><span id="level-label" class="subtle"></span></div><div id="levels" class="levels" aria-label="Уровни сложности"></div></section>
+<section class="section"><div class="section-heading"><h2>Выбери игру</h2><span class="subtle">5–10 минут</span></div><div class="games">
+<button class="game-card violet" data-mode="record"><div class="game-visual record-art"><span class="gi">⚡</span><div class="art-tile">8 × 7 <b>?</b></div><div class="art-tag">+1 балл</div></div><div class="game-info"><span class="game-type">ТРЕНИРОВКА</span><h3>Побей свой рекорд</h3><p>10 примеров, бонусы за серию и повторение ошибок.</p><span class="start">Играть <span>↗</span></span></div></button>
+<button class="game-card mint" data-mode="safe"><div class="game-visual safe-art"><div class="safe-icon"><div class="safe-wheel">✳</div><div class="safe-handle"></div></div><div class="art-tag">• • • • •</div></div><div class="game-info"><span class="game-type">КВЕСТ</span><h3>Взлом сейфа</h3><p>Реши пять примеров и получи секретный шифр.</p><span class="start">Играть <span>↗</span></span></div></button>
+<button class="game-card peach" data-mode="bingo"><div class="game-visual bingo-art"><div class="mini-grid"><i>24</i><i>42</i><i>18</i><i>56</i><i>36</i><i>49</i><i>32</i><i>63</i><i>72</i></div></div><div class="game-info"><span class="game-type">ЗАДАЧА НА ВНИМАНИЕ</span><h3>Математическое бинго</h3><p>Находи ответы на поле и собери выигрышную линию.</p><span class="start">Играть <span>↗</span></span></div></button>
+</div></section>
+<section id="review-panel" class="review-panel" hidden><div><h2>Примеры на повторение</h2><p id="review-text"></p></div><button id="review-start" class="primary">Повторить</button></section>
+</section>
+<section id="play" hidden><div class="play-top"><button class="quiet back" id="back">← Все игры</button><span id="play-level" class="tag"></span></div><div id="stage" aria-live="polite"></div></section>
+</main><footer>Математика на автомате <span>·</span> Маленькие шаги каждый день</footer>
+<noscript>Для игры необходимо включить JavaScript.</noscript>
+</body></html>
